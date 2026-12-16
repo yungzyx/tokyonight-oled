@@ -1,0 +1,26 @@
+# tokyonight-oled — git-delta for readable diffs
+# Included from your global git config by the installer:
+#   git config --global --add include.path <this file>
+[core]
+	pager = delta
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true
+	line-numbers = true
+	syntax-theme = ansi
+	file-style = bold "#7aa2f7"
+	file-decoration-style = "#3b4261" ul
+	hunk-header-style = file line-number syntax
+	hunk-header-decoration-style = "#3b4261" box
+	line-numbers-minus-style = "#f7768e"
+	line-numbers-plus-style = "#9ece6a"
+	line-numbers-zero-style = "#565f89"
+	line-numbers-left-style = "#3b4261"
+	line-numbers-right-style = "#3b4261"
+	minus-style = syntax "#2d1520"
+	minus-emph-style = syntax "#4d1f2c"
+	plus-style = syntax "#16261a"
+	plus-emph-style = syntax "#20401f"
+[merge]
+	conflictStyle = zdiff3
